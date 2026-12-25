@@ -22,7 +22,8 @@ jobs:
         run: |
           mkdir site
           unzip -o "$(ls shikshasetu_github*.zip | sort -V | tail -1)" -d site
-          ls -la site
+          unzip -o "$(ls ShikshaSetu_Website_complete*.zip | sort -V | tail -1)" -d site
+          ls -laR site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
